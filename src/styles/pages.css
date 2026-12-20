@@ -1,0 +1,253 @@
+/* Page-specific styles for project detail pages (dokkument, enys) */
+
+.dokkument-hero,
+.enys-hero {
+  margin: 0 0 3rem 0;
+  padding: 3rem 2rem;
+  border: 2px solid var(--border-color);
+  text-align: center;
+  position: relative;
+}
+
+.dokkument-hero::before,
+.enys-hero::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: 8px;
+  height: 8px;
+  background: var(--border-color);
+}
+
+.dokkument-hero::after,
+.enys-hero::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  background: var(--border-color);
+}
+
+.dokkument-title {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  margin: 0 0 1rem 0;
+  text-transform: lowercase;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.enys-title {
+  font-size: 4rem;
+  font-weight: 200;
+  letter-spacing: 0.5em;
+  margin: 0 0 1rem 0;
+  text-transform: lowercase;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.dokkument-tagline {
+  color: var(--secondary-text-color);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.enys-tagline {
+  color: var(--secondary-text-color);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background: var(--code-bg);
+  border: 1px solid var(--border-color);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+}
+
+.status-badge::before {
+  content: '● ';
+  color: var(--accent-color);
+}
+
+.content-section {
+  margin: 4rem 0;
+}
+
+.content-section h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1.5rem;
+  padding-left: 0;
+}
+
+.content-section h2::before {
+  display: none;
+}
+
+.demo-slider {
+  margin: 3rem 0;
+  border: 2px solid var(--border-color);
+  position: relative;
+}
+
+.demo-label {
+  position: absolute;
+  top: -12px;
+  left: 1rem;
+  background: var(--background-color);
+  padding: 0 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--secondary-text-color);
+  z-index: 2;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.tech-item {
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  background: var(--code-bg);
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.feature-grid--compact {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.feature-item {
+  padding: 1.5rem;
+  border-left: 2px solid var(--border-color);
+}
+
+.feature-item h3 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.75rem 0;
+  padding-left: 0;
+}
+
+.feature-item h3::before {
+  display: none;
+}
+
+.feature-item p {
+  font-size: 0.85rem;
+  color: var(--secondary-text-color);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.code-block {
+  background: var(--code-bg);
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  overflow-x: auto;
+  margin: 2rem 0;
+}
+
+.code-block pre {
+  margin: 0;
+}
+
+.install-section {
+  margin: 3rem 0;
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  background: var(--code-bg);
+}
+
+.install-section h3 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 1rem 0;
+  padding-left: 0;
+}
+
+.install-section h3::before {
+  display: none;
+}
+
+.action-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.action-link {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--border-color);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.action-link:hover {
+  background: var(--code-bg);
+  border-color: var(--accent-color);
+}
+
+.action-link.primary {
+  border-width: 2px;
+}
+
+.back-link {
+  margin-top: 4rem;
+}
+
+.paragraph-spaced {
+  margin-top: 1rem;
+}
+
+.code-note {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--secondary-text-color);
+}
+
+@media (max-width: 600px) {
+  .dokkument-title {
+    font-size: 2rem;
+    letter-spacing: 0.2em;
+  }
+
+  .enys-title {
+    font-size: 2.5rem;
+    letter-spacing: 0.3em;
+  }
+
+  .feature-grid,
+  .feature-grid--compact {
+    grid-template-columns: 1fr;
+  }
+}

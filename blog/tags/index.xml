@@ -58,34 +58,6 @@
       <description></description>
     </item>
     <item>
-      <title>Memes</title>
-      <link>https://robertozanolli.github.io/blog/tags/memes/</link>
-      <pubDate>Thu, 27 Nov 2025 22:15:30 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/memes/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Personal</title>
-      <link>https://robertozanolli.github.io/blog/tags/personal/</link>
-      <pubDate>Thu, 27 Nov 2025 22:15:30 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/personal/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Scheduling</title>
-      <link>https://robertozanolli.github.io/blog/tags/scheduling/</link>
-      <pubDate>Thu, 27 Nov 2025 22:15:30 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/scheduling/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Travel</title>
-      <link>https://robertozanolli.github.io/blog/tags/travel/</link>
-      <pubDate>Thu, 27 Nov 2025 22:15:30 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/travel/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Data Science</title>
       <link>https://robertozanolli.github.io/blog/tags/data-science/</link>
       <pubDate>Tue, 28 Oct 2025 13:21:28 +0200</pubDate>
@@ -97,6 +69,13 @@
       <link>https://robertozanolli.github.io/blog/tags/decision-trees/</link>
       <pubDate>Tue, 28 Oct 2025 13:21:28 +0200</pubDate>
       <guid>https://robertozanolli.github.io/blog/tags/decision-trees/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Personal</title>
+      <link>https://robertozanolli.github.io/blog/tags/personal/</link>
+      <pubDate>Mon, 20 Oct 2025 08:20:15 +0200</pubDate>
+      <guid>https://robertozanolli.github.io/blog/tags/personal/</guid>
       <description></description>
     </item>
   </channel>
