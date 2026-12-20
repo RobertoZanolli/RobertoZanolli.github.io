@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { motion } from 'framer-motion';
 import { Layout } from '../components/Layout';
 
 interface Quote {
@@ -117,10 +118,15 @@ export function QuotesPage() {
       <div id="quotes-container">
         {quotes ? (
           quotes.map((quote, index) => (
-            <blockquote key={`${quote.a}-${index}`}>
+            <motion.blockquote
+              key={`${quote.a}-${index}`}
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            >
               <p>{quote.q.toLowerCase()}</p>
               <cite>{(quote.a || 'unknown').toLowerCase()}</cite>
-            </blockquote>
+            </motion.blockquote>
           ))
         ) : (
           <p>loading quote...</p>

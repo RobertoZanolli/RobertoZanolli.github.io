@@ -1,5 +1,26 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { TextRoll } from './TextRoll';
+
+const NAV_ITEMS = [
+  { label: 'home', to: '/', external: false },
+  { label: 'work', to: '/work', external: false },
+  { label: 'enys', to: '/enys', external: false },
+  { label: 'quotes', to: '/quotes', external: false },
+  { label: 'blog', to: '/blog/', external: true, sameTab: true },
+  {
+    label: 'linkedin',
+    to: 'https://www.linkedin.com/in/roberto-zanolli-2003-bo/',
+    external: true,
+    sameTab: false,
+  },
+  {
+    label: 'github',
+    to: 'https://github.com/RobertoZanolli',
+    external: true,
+    sameTab: false,
+  },
+] as const;
 
 export function CurtainNav() {
   const [isOpen, setIsOpen] = useState(false);
@@ -48,37 +69,23 @@ export function CurtainNav() {
         aria-hidden={!isOpen}
       >
         <div className="curtain-nav-links">
-          <Link to="/" onClick={close}>
-            home
-          </Link>
-          <Link to="/work" onClick={close}>
-            work
-          </Link>
-          <Link to="/enys" onClick={close}>
-            enys
-          </Link>
-          <Link to="/quotes" onClick={close}>
-            quotes
-          </Link>
-          <a href="/blog/" onClick={close}>
-            blog
-          </a>
-          <a
-            href="https://www.linkedin.com/in/roberto-zanolli-2003-bo/"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={close}
-          >
-            linkedin
-          </a>
-          <a
-            href="https://github.com/RobertoZanolli"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={close}
-          >
-            github
-          </a>
+          {NAV_ITEMS.map((item) =>
+            item.external ? (
+              <a
+                key={item.label}
+                href={item.to}
+                target={item.sameTab ? undefined : '_blank'}
+                rel={item.sameTab ? undefined : 'noopener noreferrer'}
+                onClick={close}
+              >
+                <TextRoll>{item.label}</TextRoll>
+              </a>
+            ) : (
+              <Link key={item.label} to={item.to} onClick={close}>
+                <TextRoll>{item.label}</TextRoll>
+              </Link>
+            )
+          )}
         </div>
       </nav>
     </>
