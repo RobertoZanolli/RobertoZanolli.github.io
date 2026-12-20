@@ -18,7 +18,7 @@ export const projects: Project[] = [
   {
     title: 'dokkument',
     description:
-      'command-line tool for quick access to your documentation links. uses simple .dokk files to manage and open resources directly from your terminal without breaking your workflow.',
+      'zero-dependency, ai-ready cli for project docs in .dokk files. supports inline context notes, json/agents.md export, live link checks, and an optional mcp server.',
     linkLabel: 'view project',
     href: '/dokkument',
     external: false,

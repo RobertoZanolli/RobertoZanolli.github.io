@@ -12,7 +12,7 @@ export function DokkumentPage() {
     <Layout title="dokkument - roberto zanolli">
       <div className="dokkument-hero">
         <h1 className="dokkument-title">dokkument</h1>
-        <p className="dokkument-tagline">command-line documentation manager</p>
+        <p className="dokkument-tagline">zero-dependency, ai-ready cli documentation manager</p>
       </div>
 
       <section className="content-section">
@@ -23,10 +23,10 @@ export function DokkumentPage() {
           way, a way that kept me in the flow of development.
         </p>
         <p className="paragraph-spaced">
-          the solution was simple: create a lightweight command-line tool that uses human-readable
-          .dokk files to store your most important links. with a single command, you can open any
-          resource directly from your terminal. no context switching, no breaking your workflow.
-          just pure productivity.
+          it uses plain, git-friendly .dokk files as a single source of truth for both humans and
+          ai coding agents. the core stays zero-dependency python, while adding optional inline
+          context, structured json output, live link checking, markdown export for agents.md /
+          claude.md, and an optional mcp server.
         </p>
       </section>
 
@@ -39,15 +39,18 @@ export function DokkumentPage() {
         <h2>// how it works</h2>
         <div className="code-block">
           <pre>
-            <code>{`# === my project links ===
-"documentation" -> "https://docs.example.com"
-"api reference" -> "https://api.example.com"
-"dashboard" -> "https://dashboard.example.com"`}</code>
+            <code>{`# === backend ===
+"api reference" -> "https://api.example.com/openapi.json" | openapi schema and endpoints
+"runbook prod"  -> "https://wiki.example.com/runbook"     | deploy and rollback steps
+
+# === operations ===
+"dashboard"     -> "https://status.example.com"           | latency and error metrics`}</code>
           </pre>
         </div>
         <p className="code-note">
-          place the .dokk file in your project directory. run <code>dokkument</code> to see all
-          available links.
+          place the .dokk file in your project directory (or fall back to <code>~/.dokk</code>).
+          run <code>dokk</code> for the interactive menu, or add <code>--find</code>,{' '}
+          <code>--format json</code>, and <code>--check</code> for scripts and agents.
         </p>
       </section>
 
@@ -55,31 +58,34 @@ export function DokkumentPage() {
         <h2>// features</h2>
         <div className="feature-grid">
           <div className="feature-item">
-            <h3>fast access</h3>
+            <h3>ai-ready context &amp; export</h3>
             <p>
-              open any documentation or link with a single command. no typing long urls or searching
-              through bookmarks.
+              add optional <code>| context</code> notes per link and export a compact table for{' '}
+              <code>AGENTS.md</code> or <code>CLAUDE.md</code> with{' '}
+              <code>dokk --list --format agents</code>.
             </p>
           </div>
           <div className="feature-item">
-            <h3>simple format</h3>
+            <h3>optional mcp server</h3>
             <p>
-              .dokk files use a clean, readable key-value format. edit them with any text editor,
-              version control with git.
+              install <code>dokkument[mcp]</code> and run <code>dokk --mcp</code> to expose
+              read-only <code>list_docs</code>, <code>find_doc</code>, and <code>get_doc</code>{' '}
+              tools to coding agents.
             </p>
           </div>
           <div className="feature-item">
-            <h3>project-based</h3>
+            <h3>fast cli workflows</h3>
             <p>
-              each project can have its own .dokk file. the tool automatically finds and uses the
-              file in your current directory.
+              use the short <code>dokk</code> alias with <code>--init</code>, <code>--add</code>,{' '}
+              <code>--find</code>, <code>--print</code>, and <code>--copy</code>, plus automatic
+              project-root and <code>~/.dokk</code> lookup.
             </p>
           </div>
           <div className="feature-item">
-            <h3>zero dependencies</h3>
+            <h3>zero-dependency core</h3>
             <p>
-              built with python, requires no external services or databases. works offline, keeps
-              your links private.
+              pure python stdlib — including <code>dokk --check</code> for live http reachability
+              checks and structured <code>--format json</code> output.
             </p>
           </div>
         </div>
@@ -88,10 +94,12 @@ export function DokkumentPage() {
       <section className="content-section">
         <h2>// installation</h2>
         <div className="install-section">
-          <h3>via pip</h3>
+          <h3>via pip / pipx / uv</h3>
           <div className="code-block">
             <pre>
-              <code>pip install dokkument</code>
+              <code>{`pip install dokkument
+# optional mcp server for ai coding agents
+pip install "dokkument[mcp]"`}</code>
             </pre>
           </div>
         </div>
@@ -118,9 +126,8 @@ export function DokkumentPage() {
       <section className="content-section">
         <h2>// status</h2>
         <p>
-          dokkument is published and available on pypi. it&apos;s a stable tool that i use daily in
-          my own development workflow. contributions, issues, and feedback are welcome on the github
-          repository.
+          dokkument v1.1.1 is published on pypi with a zero-dependency core and optional mcp
+          support. contributions, issues, and feedback are welcome on the github repository.
         </p>
       </section>
 
