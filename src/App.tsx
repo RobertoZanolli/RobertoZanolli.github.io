@@ -4,6 +4,7 @@ import { HomePage } from './pages/HomePage';
 import { WorkPage } from './pages/WorkPage';
 import { EnysPage } from './pages/EnysPage';
 import { DokkumentPage } from './pages/DokkumentPage';
+import { SemantiqueAntPage } from './pages/SemantiqueAntPage';
 import { QuotesPage } from './pages/QuotesPage';
 
 export function App() {
@@ -13,6 +14,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/work" element={<WorkPage />} />
+          <Route path="/semantique-ant" element={<SemantiqueAntPage />} />
           <Route path="/enys" element={<EnysPage />} />
           <Route path="/dokkument" element={<DokkumentPage />} />
           <Route path="/quotes" element={<QuotesPage />} />

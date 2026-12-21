@@ -8,6 +8,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'semantique ant',
+    description:
+      'lightweight open-source system 1 decision models (ant-08b and ant-4b) built on qwen3.5 backbones for calibrated candidate scoring, ranking, and local/edge serving.',
+    linkLabel: 'view project',
+    href: '/semantique-ant',
+    external: false,
+  },
+  {
     title: 'enys',
     description:
       'ai-powered web fitness app. features an ai chatbot, workout split generator, weight tracking, and ai-driven insights for personalized training recommendations.',

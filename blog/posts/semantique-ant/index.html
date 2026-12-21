@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>introducing semantique ant - what i learned today</title>
+        <link rel="icon" href="/images/favicon.ico" type="image/x-icon"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="/styles.css">
+        <script>
+            window.MathJax = {
+                tex: {
+                    inlineMath: [['$', '$'], ['\\(', '\\)']],
+                    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+                }
+            };
+        </script>
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+
+</head>
+<body>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"></button>
+
+    <main>
+        
+<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="curtain-nav">
+    <span class="hamburger" aria-hidden="true">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+    </span>
+</button>
+
+<nav class="curtain-nav" id="curtain-nav" aria-hidden="true">
+    <div class="curtain-nav-links">
+        <a href="/">home</a>
+        <a href="/work">work</a>
+        <a href="/enys">enys</a>
+        <a href="/quotes">quotes</a>
+        <a href="/blog/">blog</a>
+        <a href="https://www.linkedin.com/in/roberto-zanolli-2003-bo/" target="_blank" rel="noopener noreferrer">linkedin</a>
+        <a href="https://github.com/RobertoZanolli" target="_blank" rel="noopener noreferrer">github</a>
+    </div>
+</nav>
+
+        
+<article class="blog-post">
+    <header class="post-header">
+        <h1>introducing semantique ant</h1>
+        <p class="post-meta">
+            <time datetime="2026-12-21">december 21, 2026</time>
+            
+            <span class="post-tags">
+                
+                <span class="tag">ai</span>
+                
+                <span class="tag">ml</span>
+                
+                <span class="tag">decision-models</span>
+                
+                <span class="tag">open-source</span>
+                
+            </span>
+            
+        </p>
+    </header>
+    
+    <div class="post-content">
+        <h1 id="introducing-semantique-ant-lightweight-decision-models">introducing semantique ant: lightweight decision models</h1>
+<p>not every problem in an ai pipeline needs a giant model writing paragraphs of reasoning. a lot of the time you just need a fast, reliable decision over a set of candidates: pick the best option, attach a calibrated probability to it, and decide whether to execute or escalate.</p>
+<p>with <a href="https://semantique-team.github.io/">semantique-team</a>, we have been building <strong>semantique ant</strong> — a small family of open-source &ldquo;system 1&rdquo; decision models designed exactly for that job.</p>
+<h2 id="the-idea">the idea</h2>
+<p>when people talk about llms in production, the default move is often to send every routing, ranking, or selection step to a large generative model. it works, but it is rarely the right tradeoff in terms of footprint, speed, or predictability.</p>
+<p>a lightweight decision model flips the framing:</p>
+<ul>
+<li>instead of open-ended generation, it focuses on <strong>candidate scoring and ranking</strong></li>
+<li>instead of ungrounded confidence, it aims for <strong>calibrated probabilities</strong></li>
+<li>instead of guessing blindly on hard cases, calibrated scores enable <strong>execute / escalate policies</strong> — handle the clear calls locally, escalate the uncertain ones to a bigger model</li>
+</ul>
+<h2 id="the-ant-family">the ant family</h2>
+<p>right now the family includes two models built on qwen3.5 backbones:</p>
+<h3 id="ant-08b">ant-08b</h3>
+<p><a href="https://github.com/semantique-team/ant-08b"><code>semantique-team/ant-08b</code></a> is built on <code>Qwen3.5-0.8B</code> and released under the apache-2.0 license. it is optimized for calibrated candidate scoring, edge deployment, and local-first pipelines where keeping the model small actually matters.</p>
+<h3 id="ant-4b">ant-4b</h3>
+<p><a href="https://github.com/semantique-team/ant-4b"><code>semantique-team/ant-4b</code></a> is the scaled variant built on <code>Qwen3.5-4B</code>. it handles text candidate ranking with calibrated probabilities and execute/escalate policies, and comes paired with a fastapi serving layer and a web playground.</p>
+<h2 id="where-to-find-everything">where to find everything</h2>
+<ul>
+<li>project overview on this site: <a href="/semantique-ant">semantique ant</a></li>
+<li>team page: <a href="https://semantique-team.github.io/">semantique-team.github.io</a></li>
+<li>repositories: <a href="https://github.com/semantique-team/ant-08b">ant-08b</a> and <a href="https://github.com/semantique-team/ant-4b">ant-4b</a></li>
+<li>model weights: <a href="https://huggingface.co/semantique-team">huggingface.co/semantique-team</a></li>
+</ul>
+<p>more notes soon as we keep iterating on the models and tooling.</p>
+
+    </div>
+</article>
+
+<div style="margin-top: 3em; padding-top: 2em; border-top: 1px solid var(--border-color);">
+    <a href="/blog/">← back to blog</a>
+</div>
+
+    </main>
+
+    <footer>
+        &copy; 2025 roberto zanolli | all rights reserved.
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>

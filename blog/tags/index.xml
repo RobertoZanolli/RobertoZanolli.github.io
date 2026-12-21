@@ -6,8 +6,36 @@
     <description>Recent content in Tags on what i learned today</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Mar 2026 20:07:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:51:57 +0100</lastBuildDate>
     <atom:link href="https://robertozanolli.github.io/blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ai</title>
+      <link>https://robertozanolli.github.io/blog/tags/ai/</link>
+      <pubDate>Mon, 21 Dec 2026 17:51:57 +0100</pubDate>
+      <guid>https://robertozanolli.github.io/blog/tags/ai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Decision-Models</title>
+      <link>https://robertozanolli.github.io/blog/tags/decision-models/</link>
+      <pubDate>Mon, 21 Dec 2026 17:51:57 +0100</pubDate>
+      <guid>https://robertozanolli.github.io/blog/tags/decision-models/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ml</title>
+      <link>https://robertozanolli.github.io/blog/tags/ml/</link>
+      <pubDate>Mon, 21 Dec 2026 17:51:57 +0100</pubDate>
+      <guid>https://robertozanolli.github.io/blog/tags/ml/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open-Source</title>
+      <link>https://robertozanolli.github.io/blog/tags/open-source/</link>
+      <pubDate>Mon, 21 Dec 2026 17:51:57 +0100</pubDate>
+      <guid>https://robertozanolli.github.io/blog/tags/open-source/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Deep Learning</title>
       <link>https://robertozanolli.github.io/blog/tags/deep-learning/</link>
@@ -23,13 +51,6 @@
       <description></description>
     </item>
     <item>
-      <title>Ml</title>
-      <link>https://robertozanolli.github.io/blog/tags/ml/</link>
-      <pubDate>Fri, 27 Mar 2026 20:07:00 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/ml/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Neural Networks</title>
       <link>https://robertozanolli.github.io/blog/tags/neural-networks/</link>
       <pubDate>Fri, 27 Mar 2026 20:07:00 +0100</pubDate>
@@ -41,13 +62,6 @@
       <link>https://robertozanolli.github.io/blog/tags/python/</link>
       <pubDate>Fri, 27 Mar 2026 20:07:00 +0100</pubDate>
       <guid>https://robertozanolli.github.io/blog/tags/python/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ai</title>
-      <link>https://robertozanolli.github.io/blog/tags/ai/</link>
-      <pubDate>Fri, 12 Dec 2025 14:45:04 +0100</pubDate>
-      <guid>https://robertozanolli.github.io/blog/tags/ai/</guid>
       <description></description>
     </item>
     <item>

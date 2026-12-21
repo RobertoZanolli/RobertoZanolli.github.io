@@ -6,8 +6,15 @@
     <description>Recent content on what i learned today</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Mar 2026 20:07:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:51:57 +0100</lastBuildDate>
     <atom:link href="https://robertozanolli.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>introducing semantique ant</title>
+      <link>https://robertozanolli.github.io/blog/posts/semantique-ant/</link>
+      <pubDate>Mon, 21 Dec 2026 17:51:57 +0100</pubDate>
+      <guid>https://robertozanolli.github.io/blog/posts/semantique-ant/</guid>
+      <description>&lt;h1 id=&#34;introducing-semantique-ant-lightweight-decision-models&#34;&gt;introducing semantique ant: lightweight decision models&lt;/h1&gt;&#xA;&lt;p&gt;not every problem in an ai pipeline needs a giant model writing paragraphs of reasoning. a lot of the time you just need a fast, reliable decision over a set of candidates: pick the best option, attach a calibrated probability to it, and decide whether to execute or escalate.&lt;/p&gt;&#xA;&lt;p&gt;with &lt;a href=&#34;https://semantique-team.github.io/&#34;&gt;semantique-team&lt;/a&gt;, we have been building &lt;strong&gt;semantique ant&lt;/strong&gt; — a small family of open-source &amp;ldquo;system 1&amp;rdquo; decision models designed exactly for that job.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>building a neural network from scratch with keras</title>
       <link>https://robertozanolli.github.io/blog/posts/neural-net-keras/</link>
